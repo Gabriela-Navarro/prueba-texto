@@ -1,0 +1,3 @@
+Prueba de push desde VSCode
+
+Este archivo fue creado únicamente para verificar que puedo hacer commits y push desde Visual Studio Code hacia GitHub.
